@@ -1,0 +1,153 @@
+{
+  "n_rows": 35000,
+  "columns": {
+    "Writer_sent": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Joy": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Sadness": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Anticipation": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Surprise": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Anger": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Fear": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Disgust": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Writer_Trust": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_sent": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Joy": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Sadness": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Anticipation": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Surprise": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Anger": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Fear": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Disgust": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader1_Trust": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_sent": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Joy": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Sadness": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Anticipation": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Surprise": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Anger": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Fear": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Disgust": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader2_Trust": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_sent": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Joy": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Sadness": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Anticipation": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Surprise": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Anger": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Fear": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Disgust": {
+      "missing": 0,
+      "out_of_range": 0
+    },
+    "Reader3_Trust": {
+      "missing": 0,
+      "out_of_range": 0
+    }
+  },
+  "missing_text": 0,
+  "missing_datetime": 67,
+  "total_missing_labels": 0,
+  "total_out_of_range": 0
+}

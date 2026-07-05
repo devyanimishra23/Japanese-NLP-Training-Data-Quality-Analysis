@@ -1,0 +1,113 @@
+{
+  "POLARITY_FLIP": [
+    {
+      "text": "この時間って猫たちも人間たちも寝静まってほんと集中できる時間ではあるが身体には良くないんだろうな。",
+      "Writer_sent": -2,
+      "Reader1_sent": 1,
+      "Reader2_sent": 0,
+      "Reader3_sent": -1
+    },
+    {
+      "text": "金額が増えてきたのは良いことだけど対象絞る必要はないわ。この状況でいつまでも緊縮思考はよろしくない。",
+      "Writer_sent": -1,
+      "Reader1_sent": 1,
+      "Reader2_sent": 0,
+      "Reader3_sent": -2
+    },
+    {
+      "text": "Zoom研修講師やった。最高に難易度高いな。挙手、チャット、ブレイクアウト使ってほんのり双方向性は出たけども。Zoom時代のファシリテーション本が流行る予感。",
+      "Writer_sent": 0,
+      "Reader1_sent": 1,
+      "Reader2_sent": 1,
+      "Reader3_sent": -2
+    },
+    {
+      "text": "もう少し自分で解決しようとする、自分ごと感のあるリーダはおらんもんか。",
+      "Writer_sent": 0,
+      "Reader1_sent": 1,
+      "Reader2_sent": 0,
+      "Reader3_sent": -2
+    },
+    {
+      "text": "悔しいから、しんどいけどお出かけしよかな",
+      "Writer_sent": 1,
+      "Reader1_sent": 1,
+      "Reader2_sent": -1,
+      "Reader3_sent": -2
+    }
+  ],
+  "NEUTRAL_BOUNDARY": [
+    {
+      "text": "本当に伝えたいことがあっても、検索キーワードにのらなかったりするので、伝えづらいものもある。\n\n思想とかってPV伸びにくい気がする。",
+      "Writer_sent": -1,
+      "Reader1_sent": -1,
+      "Reader2_sent": 0,
+      "Reader3_sent": -1
+    },
+    {
+      "text": "やっぱりなんというか、自分のペースで生きたいんだなあと。うーん、やっぱり社会には向いていなさそう笑",
+      "Writer_sent": 1,
+      "Reader1_sent": -1,
+      "Reader2_sent": 0,
+      "Reader3_sent": -2
+    },
+    {
+      "text": "ダイエットのビフォーアフター画像で、アフターがO脚とかX脚だと一緒に森拓スキニー本しようぜ！って思う。森拓良いよ森拓。",
+      "Writer_sent": 1,
+      "Reader1_sent": 1,
+      "Reader2_sent": 0,
+      "Reader3_sent": 1
+    },
+    {
+      "text": "ネットばかり見てると\n行きたい場所が増えるのよね。\n良いんだか悪いんだか\n\n今は色々考える時期かねえ。",
+      "Writer_sent": 0,
+      "Reader1_sent": 0,
+      "Reader2_sent": 0,
+      "Reader3_sent": -2
+    },
+    {
+      "text": "ジメジメムシムシスル",
+      "Writer_sent": -1,
+      "Reader1_sent": -1,
+      "Reader2_sent": 0,
+      "Reader3_sent": -2
+    }
+  ],
+  "INTENSITY_ONLY": [
+    {
+      "text": "畑行きたいなぁ\n\n明日晴れたら行こうかなぁ",
+      "Writer_sent": 0,
+      "Reader1_sent": 1,
+      "Reader2_sent": 1,
+      "Reader3_sent": 2
+    },
+    {
+      "text": "焼肉食べてミニストップで美味しいアイスも買って、今日はいい一日だったなぁ",
+      "Writer_sent": 1,
+      "Reader1_sent": 1,
+      "Reader2_sent": 1,
+      "Reader3_sent": 2
+    },
+    {
+      "text": "ハッピーターン食べたい！ターン王子！",
+      "Writer_sent": 1,
+      "Reader1_sent": 1,
+      "Reader2_sent": 1,
+      "Reader3_sent": 2
+    },
+    {
+      "text": "渚の〜の河合くんは最高だった…あの幸せそうな顔がね…うん",
+      "Writer_sent": 2,
+      "Reader1_sent": 1,
+      "Reader2_sent": 2,
+      "Reader3_sent": 2
+    },
+    {
+      "text": "お昼食べすぎて、帰ってきてお腹空かないからとりあえず朝のみ損ねたヤクルト飲んで今、お腹痛い",
+      "Writer_sent": -1,
+      "Reader1_sent": -1,
+      "Reader2_sent": -1,
+      "Reader3_sent": -2
+    }
+  ]
+}

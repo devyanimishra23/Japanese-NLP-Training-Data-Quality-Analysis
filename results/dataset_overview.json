@@ -1,0 +1,22 @@
+{
+  "n_posts": 35000,
+  "n_writers": 60,
+  "n_reader_annotators": 3,
+  "time_span": [
+    "2011-02-22 02:39:00",
+    "2020-11-02 22:07:00"
+  ],
+  "splits": {
+    "train": 30000,
+    "test": 2500,
+    "dev": 2500
+  },
+  "sentiment_distribution_reader_majority": {
+    "-2": 0.0649,
+    "-1": 0.2541,
+    "0": 0.3645,
+    "1": 0.2477,
+    "2": 0.0689
+  },
+  "full_3reader_agreement_rate": 0.1924
+}

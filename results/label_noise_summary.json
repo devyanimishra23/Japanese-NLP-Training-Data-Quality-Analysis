@@ -1,0 +1,15 @@
+{
+  "n_items": 35000,
+  "n_candidates_confident_joint": 9722,
+  "candidates_pct_upper_bound": 27.78,
+  "n_flagged_severe": 1311,
+  "flagged_severe_pct": 3.75,
+  "class_thresholds": {
+    "-2": 0.1488,
+    "-1": 0.4031,
+    "0": 0.4754,
+    "1": 0.399,
+    "2": 0.2139
+  },
+  "mean_self_confidence": 0.3989
+}

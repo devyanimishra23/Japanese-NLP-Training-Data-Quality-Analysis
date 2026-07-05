@@ -1,0 +1,75 @@
+{
+  "n_rows": 35000,
+  "exact_duplicate_rows": 251,
+  "exact_duplicate_groups": 93,
+  "largest_duplicate_group": 24,
+  "near_duplicate_pairs": 421,
+  "near_threshold": 0.9,
+  "label_conflicts_in_duplicates": {
+    "duplicate_groups": 93,
+    "groups_with_conflicting_labels": 17,
+    "conflict_rate_pct": 18.28
+  },
+  "near_duplicate_examples": [
+    {
+      "text_a": "がんばれ！",
+      "text_b": "大迫がんばれ！大迫がんばれ！1秒でも削れ！！",
+      "label_a": 1,
+      "label_b": 1
+    },
+    {
+      "text_a": "がんばれ！",
+      "text_b": "チーム大野がんばれ！",
+      "label_a": 1,
+      "label_b": 1
+    },
+    {
+      "text_a": "暑い…寒い…暑い…",
+      "text_b": "大阪暑い…",
+      "label_a": -2,
+      "label_b": -1
+    },
+    {
+      "text_a": "お裁縫…",
+      "text_b": "お裁縫…",
+      "label_a": 0,
+      "label_b": 0
+    },
+    {
+      "text_a": "お裁縫…",
+      "text_b": "馬太郎…",
+      "label_a": 0,
+      "label_b": 0
+    },
+    {
+      "text_a": "お裁縫…",
+      "text_b": "でぶ…",
+      "label_a": 0,
+      "label_b": -1
+    },
+    {
+      "text_a": "お裁縫…",
+      "text_b": "矛盾...",
+      "label_a": 0,
+      "label_b": -1
+    },
+    {
+      "text_a": "お裁縫…",
+      "text_b": "体調...",
+      "label_a": 0,
+      "label_b": 0
+    },
+    {
+      "text_a": "お裁縫…",
+      "text_b": "宮迫…",
+      "label_a": 0,
+      "label_b": 0
+    },
+    {
+      "text_a": "お裁縫…",
+      "text_b": "うそ金山…",
+      "label_a": 0,
+      "label_b": 0
+    }
+  ]
+}

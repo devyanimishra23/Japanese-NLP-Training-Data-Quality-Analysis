@@ -1,0 +1,47 @@
+{
+  "sentiment_5class": {
+    "mean_pairwise_cohen_kappa_readers": 0.2235,
+    "mean_pairwise_cohen_kappa_quadratic_readers": 0.6086,
+    "fleiss_kappa_readers": 0.1948,
+    "krippendorff_alpha_ordinal_readers": 0.6455,
+    "krippendorff_alpha_nominal_readers": 0.1948,
+    "full_3reader_agreement_rate": 0.1924,
+    "mean_writer_reader_cohen_kappa": 0.2178,
+    "mean_writer_reader_cohen_kappa_quadratic": 0.5541,
+    "fleiss_interpretation": "slight"
+  },
+  "fleiss_kappa_per_emotion": {
+    "Joy": {
+      "intensity_4class": 0.415,
+      "binary_presence": 0.501
+    },
+    "Sadness": {
+      "intensity_4class": 0.3446,
+      "binary_presence": 0.3986
+    },
+    "Anticipation": {
+      "intensity_4class": 0.3959,
+      "binary_presence": 0.4112
+    },
+    "Surprise": {
+      "intensity_4class": 0.3236,
+      "binary_presence": 0.3254
+    },
+    "Anger": {
+      "intensity_4class": 0.4052,
+      "binary_presence": 0.5335
+    },
+    "Fear": {
+      "intensity_4class": 0.2899,
+      "binary_presence": 0.3235
+    },
+    "Disgust": {
+      "intensity_4class": 0.2508,
+      "binary_presence": 0.3265
+    },
+    "Trust": {
+      "intensity_4class": 0.1167,
+      "binary_presence": 0.1562
+    }
+  }
+}

@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: "JAQA: Japanese Annotation Quality Analysis"
+message: >-
+  If you use this framework, please also cite the WRIME dataset papers below.
+type: software
+license: MIT
+references:
+  - type: conference-paper
+    title: "WRIME: A New Dataset for Emotional Intensity Estimation with Subjective and Objective Annotations"
+    authors:
+      - family-names: Kajiwara
+        given-names: Tomoyuki
+      - family-names: Chu
+        given-names: Chenhui
+      - family-names: Takemura
+        given-names: Noriko
+      - family-names: Nakashima
+        given-names: Yuta
+      - family-names: Nagahara
+        given-names: Hajime
+    collection-title: "Proceedings of NAACL-HLT 2021"
+    year: 2021
+  - type: conference-paper
+    title: "A Japanese Dataset for Subjective and Objective Sentiment Polarity Classification in Micro Blog Domain"
+    authors:
+      - family-names: Suzuki
+        given-names: Haruya
+      - family-names: Miyauchi
+        given-names: Yuto
+      - family-names: Akiyama
+        given-names: Kazuki
+      - family-names: Kajiwara
+        given-names: Tomoyuki
+      - family-names: Ninomiya
+        given-names: Takashi
+      - family-names: Takemura
+        given-names: Noriko
+      - family-names: Nakashima
+        given-names: Yuta
+      - family-names: Nagahara
+        given-names: Hajime
+    collection-title: "Proceedings of LREC 2022"
+    year: 2022

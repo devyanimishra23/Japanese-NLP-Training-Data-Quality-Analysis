@@ -1,0 +1,9 @@
+category,type,count,pct_of_corpus,rate_in_disagreements_pct,rate_in_agreements_pct,enrichment
+POLARITY_FLIP,disagreement,1553,4.44,,,
+NEUTRAL_BOUNDARY,disagreement,18150,51.86,,,
+INTENSITY_ONLY,disagreement,8562,24.46,,,
+WRITER_READER_GAP,subjective-objective,3611,10.32,,,
+SHORT_TEXT,ambiguity modifier,3389,9.68,8.44,14.89,0.57
+EMOJI_KAOMOJI,ambiguity modifier,2954,8.44,8.82,6.83,1.29
+IRONY_ELLIPSIS,ambiguity modifier,4009,11.45,12.02,9.07,1.33
+QUESTION_FORM,ambiguity modifier,2613,7.47,6.65,10.87,0.61

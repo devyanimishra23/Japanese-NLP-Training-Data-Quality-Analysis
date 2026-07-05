@@ -1,0 +1,7 @@
+{
+  "n_texts": 35000,
+  "changed_by_nfkc": 11511,
+  "changed_by_nfkc_pct": 32.89,
+  "contains_halfwidth_katakana": 0,
+  "contains_fullwidth_alnum": 955
+}
